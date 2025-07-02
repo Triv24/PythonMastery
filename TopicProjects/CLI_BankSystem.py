@@ -62,3 +62,16 @@ bank = Bank("Azizi Bank")
 
 # Create Account :
 alice_account = bank.create_account(1001, "Alice", 1000)
+bob_account = bank.create_account(1003, "Bob", 500)
+
+# Accessing Accounts :
+alice_account = bank.get_account(1001)
+bob_account = bank.get_account(1003)
+
+# Making Transaction :
+alice_account.deposit(500)
+alice_account.withdrawal(200)
+alice_account.display_balance()
+alice_account.display_transaction()
+
+
