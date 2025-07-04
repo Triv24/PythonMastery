@@ -9,7 +9,7 @@
 # APIS in Python (youtube) :
 
 - Python requires a package called `requests` to be installed in your device to handle api data
-- for that , use command `pip install requests` in your terminal
+- for that, use the command `pip install requests` in your terminal
 
-- Kindly refer to the course instructor `Craige Dennis` from freecodecamp.org 's Yputube channel :
+- Kindly refer to the course instructor `Craige Dennis` from freecodecamp.org 's Youtube channel :
     - [Python API Tutorial](https://youtu.be/WXsD0ZgxjRw?si=AeNbac5Gx351WsvP)
