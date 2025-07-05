@@ -64,3 +64,42 @@
 - Try to make a request to the API using a tool like Postman or cURL.
 - Try to understand the response from the API, and how it relates to the request you made.
 
+### One more thing to explore about API - Status Codes :
+- Status codes are used to indicate the outcome of a request.
+- They are usually 3-digit numbers, and they can be categorized into five groups:
+    - 1xx : Informational
+    - 2xx : Success
+    - 3xx : Redirection
+    - 4xx : Client Error
+    - 5xx : Server Error
+   
+- Here are some common status codes :
+    - 200 : OK
+    - 201 : Created
+    - 202 : Accepted
+    - 204 : No Content
+    - 400 : Bad Request
+    - 401 : Unauthorized
+    - 403 : Forbidden
+    - 404 : Not Found
+    - 500 : Internal Server Error
+
+- For example, a 200 status code means the request was successful, while a 404 status code means the requested resource was not found.
+
+
+### The `curl` command :
+- `Curl` is an Open Source Tool that is used to send data back and forth and it runs locally on your computer.
+- `curl` is a command-line tool that allows you to send HTTP requests and view HTTP responses
+- to install `curl` on your computer, you can use the following command :
+    - `sudo apt-get install curl` (for Ubuntu)
+    - `brew install curl` (for Mac)
+    - `pip install requests` (for Python)
+
+- Here are some common `curl` commands :
+    - `curl -X GET http://example.com` : Send a GET request to the specified
+    - `curl -X POST http://example.com` : Send a POST request to the specified
+    - `curl -X PUT http://example.com` : Send a PUT request to the specified
+    - `curl -X DELETE http://example.com` : Send a DELETE request to the specified
+    - `curl -X GET http://example.com -H "Authorization: Bearer YOUR_TOKEN"` : Send a GET request to the specified with a Bearer token
+
+ - `curl -X POST http://example.com -H "Content-Type: application/json"` : Send a POST request to the specified with a JSON body
