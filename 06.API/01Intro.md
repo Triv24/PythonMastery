@@ -195,3 +195,4 @@
     - `curl -X GET http://example.com -H "Authorization: Bearer YOUR_TOKEN"` : Send a GET request to the specified with a Bearer token
 
  - `curl -X POST http://example.com -H "Content-Type: application/json"` : Send a POST request to the specified with a JSON body
+
