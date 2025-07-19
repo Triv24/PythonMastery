@@ -47,3 +47,59 @@ print(thisList)
 thisList.append('b')
 print(thisList)
 ```
+
+## slicing in Lists :
+
+```py
+list1 = [1, 2, 3,4, 5, 6,7]
+
+print(list1[1:5])
+print(list1[3:])
+print(list1[:5])
+
+print(list1[::2]) # prints every 2nd element (Iterates over all the elements and starting from first element, prints every 2nd element)
+
+print(list1[::-1]) # prints the list in reverse order with every 1st element i.e. all elements
+print(list1[::-2]) # prints the list in reverse order with every 2nd element
+```
+
+## Printing the values & index of list in 1 iteration :
+- It can be done by using `enumerate()` function in python.
+
+```py
+list1 = [1, 2, 3, 4, 5, 6, 7]
+
+for index, nums in enumerate(list1) :
+    print(f"Index: {index}, Value: {nums}")
+```
+
+## List Comprehension :
+
+- whatever we want to do in a list, we can do that in the list itself :
+
+- It is a more compact way of creating lists.
+- It is faster than using for loops to create lists.
+
+- Example :
+
+`list1 = [x**2 for x in range(0,6)]`
+
+`even_nums = [num for num in range(10) if num%2==0]`
+
+```py
+list1 = [1, 2, 3, 4]
+list2 = ['a', 'b', 'c', 'd' ]
+
+pair_list = [[i,j] for i in list1 for j in list2 if i==j]
+print(pair_list)
+```
+
+### List comprehension with function calls :
+- We can use function calls inside list comprehension.
+
+- For Example :
+
+```py
+words = ['hello', 'world', 'python', 'programming']
+lengths = [len(word) for word in words]
+```

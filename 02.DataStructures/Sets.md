@@ -1,5 +1,6 @@
 # Sets in Python :
 - A set is an unordered collection of unique elements.
+- They don't allow duplicate entries in sets
 - Sets are mutable, meaning they can be modified after creation.
 - Sets are defined using the set() function or the {} syntax.
 - Sets are used to store a collection of unique elements, and they are often used in combination with other data structures, such as lists and dictionaries.
