@@ -18,3 +18,5 @@
 4. `Error`: This tells that due to a more serious problem, the software has not been able to perform some function.
 
 5. `Critical`: This tells serious error, indicating that the program itself may be unable to continue running.
+
+https://www.geeksforgeeks.org/python/logging-in-python/
